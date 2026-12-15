@@ -81,6 +81,7 @@ return {
 
 		["chatcmd.use_console_dumbass"] = "Type this in the console, not in the chat.",
 		["chatcmd.custom_build_on_server"] = "The build mode is automatic on this server. If you want to remove your weapons type 'build' in the console.",
+		["chatcmd.weapons_not_cmds"] = "To switch to PVP mode, simply grab any weapon, for example a pistol.",
 
 		["pvp.entered_pvp"] = "You have entered PVP mode!",
 		["pvp.no_noclip_time"] = "Switching to build mode, can't use noclip for %i seconds.",
@@ -190,6 +191,7 @@ return {
 
 		["chatcmd.use_console_dumbass"] = "В консоль пиши, не в чат.",
 		["chatcmd.custom_build_on_server"] = "На этом сервере автоматический build режим. Если вы хотите удалить оружие напишите 'build' в консоль.",
+		["chatcmd.weapons_not_cmds"] = "Чтобы зайти в PVP режим, просто возьмите любое оружие, по типу пистолета.",
 
 		["pvp.entered_pvp"] = "Вы вошли в PVP режим!",
 		["pvp.no_noclip_time"] = "Переходим в режим строительства, нельзя использовать noclip ещё %i секунд.",

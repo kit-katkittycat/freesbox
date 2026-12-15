@@ -3,6 +3,7 @@
 local chatcmds =
 {
 	["+drop"] = "chatcmd.use_console_dumbass",
+	["!pvp"] = "chatcmd.weapons_not_cmds",
 }
 
 hook.Add("PlayerSay", "explain_commands", function (sender, text, teamChat)
